@@ -1,0 +1,6 @@
+g++ project1_task1.cpp fraction.cpp -o task1.exe
+.\task1.exe
+
+Fraction is: 3/5
+Numerator: 3
+Denominator: 5
